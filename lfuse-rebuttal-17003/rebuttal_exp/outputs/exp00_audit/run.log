@@ -1,0 +1,15 @@
+E-commerce Convex: alpha=0.4, MRR@10=0.305742
+E-commerce GBDT-seed-0: MRR@10=0.335160, iterations=101
+E-commerce GBDT-seed-1: MRR@10=0.338286, iterations=126
+E-commerce GBDT-seed-2: MRR@10=0.335474, iterations=97
+E-commerce GBDT-seed-3: MRR@10=0.336954, iterations=109
+E-commerce GBDT-seed-4: MRR@10=0.339669, iterations=129
+E-commerce GBDT-seed-42: MRR@10=0.338532, iterations=126
+E-commerce GBDT-seed-43: MRR@10=0.337050, iterations=120
+E-commerce GBDT-seed-44: MRR@10=0.338180, iterations=105
+E-commerce GBDT-seed-45: MRR@10=0.338299, iterations=127
+E-commerce GBDT-seed-46: MRR@10=0.335609, iterations=123
+BLOCKED: rebuttal_exp/outputs/exp00_audit/summary.md
+Validated rebuttal_exp/outputs/exp00_audit/per_query_metrics.parquet: 1000 rows / 27 columns
+Validated rebuttal_exp/outputs/exp00_audit/esci/per_query_metrics.parquet: 1000 rows / 7 columns
+Verified early-revision replay, legacy and AD seed sets, ESCI replay, and final stage-0 BLOCKED gate
